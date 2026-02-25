@@ -1,0 +1,21 @@
+services:
+  api:
+    build: .
+    ports:
+      - "9001:9000"
+    environment:
+      - PORT=9000
+      - CORS_ORIGINS=http://localhost:5174
+    volumes:
+      - ./esm_fullstack_challenge:/python-package/esm_fullstack_challenge
+    command: api
+  dashboard:
+    build: ./dashboard
+    ports:
+      - "5174:5173"
+    environment:
+      - PORT=9000
+      - VITE_REACT_APP_API_URL=http://localhost:9001
+    volumes:
+      - ./dashboard/src:/app/src
+    command: start
