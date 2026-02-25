@@ -20,7 +20,7 @@ Changes cover options 1, 2, and 3 (one visualization added for option 3).
 
 6. **I wasn't able to perfect everything in ~2 hours, but I would probably:**
 - For CRUD updates, implement SCD Type 2 for history and design update processes to be durable and resilient to container restarts.
-Combine season analysis and all time leaderboards or at the very least create a single dashboard home page that you could drill further into for more specific analyses for example a single driver analysis where more details are provided and potentially predictive modeling (we did this at the Galaxy).
+- Combine season analysis and all time leaderboards or at the very least create a single dashboard home page that you could drill further into for more specific analyses for example a single driver analysis where more details are provided and potentially predictive modeling (we did this at the Galaxy).
 - Have a basis for weighting season performance. My weights were arbitrary.
 - Add nationality analyses
 - Menu bar/title changes on some routes but it should still say F1 in the title and have a subtitle for each page instead.
