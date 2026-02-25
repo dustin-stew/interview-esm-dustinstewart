@@ -3,7 +3,7 @@ Changes cover options 1, 2, and 3 (one visualization added for option 3).
 
 1. Updated the dashboard to show three all time leaderboards (race wins, podiums, championships) each backed by its own endpoint not just one. Also made it so names link to their detail page. ([dashboard.py](esm_fullstack_challenge/routers/dashboard.py), [dashboard.tsx](dashboard/src/pages/dashboard.tsx))
 
-2. Added a season analysis page with line chart of driver finishing positions per race. Includes a season dropdown, a team filter, and two weighting toggles: teammate performance (1% per position ahead) and qualification vs finish (3% per grid position gained). ([season_analysis.py](esm_fullstack_challenge/routers/season_analysis.py), [season_analysis.tsx](dashboard/src/pages/season_analysis.tsx))
+2. Added a season analysis page with line chart of driver finishing positions per race. Includes a season dropdown, a team filter, and two weighting toggles: teammate performance (1% per position ahead) and qualification vs finish (3% per grid position gained). This was just a proof of a concept, it would need to be adjusted to be more useful. ([season_analysis.py](esm_fullstack_challenge/routers/season_analysis.py), [season_analysis.tsx](dashboard/src/pages/season_analysis.tsx))
 
 3. Updated the races detail page to include tabbed sections for circuit info, race drivers, and race constructors. ([races.tsx](dashboard/src/pages/races.tsx))
 
