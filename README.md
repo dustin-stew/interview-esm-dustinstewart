@@ -1,4 +1,6 @@
 # Change Guide for Reviewers
+NOTE: I have the host set to 5174 (http://localhost:5174/)
+
 Changes cover options 1, 2, and 3 (one visualization added for option 3).
 
 1. Updated the dashboard to show three all time leaderboards (race wins, podiums, championships) each backed by its own endpoint not just one. Also made it so names link to their detail page. ([dashboard.py](esm_fullstack_challenge/routers/dashboard.py), [dashboard.tsx](dashboard/src/pages/dashboard.tsx))
@@ -17,7 +19,8 @@ Changes cover options 1, 2, and 3 (one visualization added for option 3).
    - [dashboard/src/Layout.tsx](dashboard/src/Layout.tsx)
 
 6. **I wasn't able to perfect everything in ~2 hours, but I would probably:**
-- Combine season analysis and all time leaderboards or at the very least create a single dashboard home page that you could drill further into for more specific analyses for example a single driver analysis where more details are provided and potentially predictive modeling (we did this at the Galaxy).
+- For CRUD updates, implement SCD Type 2 for history and design update processes to be durable and resilient to container restarts.
+Combine season analysis and all time leaderboards or at the very least create a single dashboard home page that you could drill further into for more specific analyses for example a single driver analysis where more details are provided and potentially predictive modeling (we did this at the Galaxy).
 - Have a basis for weighting season performance. My weights were arbitrary.
 - Add nationality analyses
 - Menu bar/title changes on some routes but it should still say F1 in the title and have a subtitle for each page instead.
